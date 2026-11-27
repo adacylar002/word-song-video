@@ -1,4 +1,4 @@
-# 单词唱成歌 · Word Song Video
+# 单词变漫画 MV · Word Song Video
 
 把英语单词编成歌，做成带中英字幕的竖屏视频。也可以上传已有歌曲，给它配上漫画和字幕。
 
@@ -11,7 +11,7 @@
 如果你的 AI 助手支持从 GitHub 安装 Agent Skills，把这句话复制到对话里：
 
 ```text
-请帮我安装「单词唱成歌」这个 Skill，仓库地址是 https://github.com/adacylar002/word-song-video
+请帮我安装「单词变漫画 MV」这个 Skill，仓库地址是 https://github.com/adacylar002/word-song-video
 ```
 
 **手动安装**也可以。[下载技能包](https://github.com/adacylar002/word-song-video/releases/latest/download/word-song-video.zip)，助手支持上传技能包时，直接选择 ZIP。如果助手要求导入文件夹，就先解压，选择里面含有 `SKILL.md` 的整个 `word-song-video` 文件夹。
@@ -31,7 +31,7 @@ npx skills add adacylar002/word-song-video
 
 **我有一组词**
 
-> 用「单词唱成歌」把 Sleepmaxxing、Tokenmaxxing、Cozymaxxing 编成一首英语歌，做成带中文字幕的漫画视频。
+> 用「单词变漫画 MV」把 Sleepmaxxing、Tokenmaxxing、Cozymaxxing 编成一首英语歌，做成带中文字幕的漫画视频。
 
 换成你想教的词就行。确认歌词和曲风后，可以上传自己的录音，也可以选择在线作曲。
 

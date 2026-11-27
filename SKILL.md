@@ -1,7 +1,7 @@
 ---
 name: word-song-video
 description: 在用户想把英语单词唱成歌、或把已有歌曲做成单词学习视频时使用。产出按实唱配英中字幕的竖屏 MP4，支持词卡与有角色、动作和结尾的漫画短剧。
-display_name: 单词唱成歌
+display_name: 单词变漫画 MV
 display_name_en: Word Song Video
 description_zh: 把一组英语单词编成能跟唱的漫画短片，按实唱配上英中字幕，也可上传自己的歌曲。
 description_en: Turn vocabulary into a sing-along comic video with English and Chinese captions, using a new song or your own recording.
@@ -14,7 +14,7 @@ examples_en:
   - Write a sing-along song for jump, clap and spin. Show me the lyrics first.
 ---
 
-# 单词唱成歌
+# 单词变漫画 MV
 
 目标是让观众听懂、记住目标词，并愿意把歌看完。先依据本次对话判断用户要写新歌、修改歌词，还是用指定录音做视频。用户已给的词、受众、偏好和决定直接沿用。只有用户要求续做时才读取指定的旧作品。开始制作时，在用户工作区中、技能安装目录以外创建本次作品目录，所有歌词、录音、插画、临时文件和视频都存入那里。
 
