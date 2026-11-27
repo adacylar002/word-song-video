@@ -2,11 +2,9 @@
 
 给它几个想教的英语单词，把它们编成能跟唱的小歌，再配上漫画和中英字幕。你也可以带上自己录好的歌，直接从配画面开始。成片是可以在手机上播放的竖屏 MP4。
 
-**[下载技能包（ZIP）](https://github.com/adacylar002/word-song-video/releases/latest/download/word-song-video.zip)** · **[下载 22 秒原声样片（MP4）](https://github.com/adacylar002/word-song-video/releases/latest/download/five-words.mp4)**
+**[下载 22 秒原声样片（MP4）](https://github.com/adacylar002/word-song-video/releases/latest/download/five-words.mp4)** · **[下载技能包（ZIP）](https://github.com/adacylar002/word-song-video/releases/latest/download/word-song-video.zip)**
 
-[![样片中的漫画角色正在刷腮红，字幕唱到 Glow up, feel fine!](demo/cover.jpg)](https://github.com/adacylar002/word-song-video/releases/latest/download/five-words.mp4)
-
-这首样片唱了五个以 *-maxxing* 结尾的词。听到第 5 秒，留意 **Sleepmaxxing** 那一句：先唱 “Eight hours”，画面上写着「睡足八小时」；接着一句 “No phone!” 落下来，字幕也切成「手机？扣下！」。你可以用同样的方法，把下一课的单词放进动作和唱词里。
+[![单词唱成歌样片封面，点击打开完整 MP4 的仓库页面](demo/cover.jpg)](https://github.com/adacylar002/word-song-video/blob/main/demo/five-words.mp4)
 
 ## 装好后，试着这样说
 
