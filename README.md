@@ -4,7 +4,7 @@
 
 **[下载 22 秒原声样片（MP4）](https://github.com/adacylar002/word-song-video/releases/latest/download/five-words.mp4)** · **[下载技能包（ZIP）](https://github.com/adacylar002/word-song-video/releases/latest/download/word-song-video.zip)**
 
-[![漫画样片封面，点击打开完整 MP4 的仓库页面](demo/cover.jpg)](https://github.com/adacylar002/word-song-video/blob/main/demo/five-words.mp4)
+[![三格漫画样片：Sleepmaxxing、Tokenmaxxing、Cozymaxxing，点击打开完整样片](demo/cover.jpg)](https://github.com/adacylar002/word-song-video/blob/main/demo/five-words.mp4)
 
 ## 安装
 
@@ -31,7 +31,7 @@ npx skills add adacylar002/word-song-video
 
 **我有一组词**
 
-> 用「单词唱成歌」把 jump、clap、spin 编成一首英语歌，做成带中文字幕的漫画视频。
+> 用「单词唱成歌」把 Sleepmaxxing、Tokenmaxxing、Cozymaxxing 编成一首英语歌，做成带中文字幕的漫画视频。
 
 换成你想教的词就行。确认歌词和曲风后，可以上传自己的录音，也可以选择在线作曲。
 
