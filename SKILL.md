@@ -5,7 +5,7 @@ display_name: 单词唱成歌
 display_name_en: Word Song Video
 description_zh: 把一组英语单词编成能跟唱的漫画短片，按实唱配上英中字幕，也可上传自己的歌曲。
 description_en: Turn vocabulary into a sing-along comic video with English and Chinese captions, using a new song or your own recording.
-version: 0.1.0
+version: 0.1.1
 author: adacylar002
 examples_zh:
   - 把 jump、clap、spin 写成一首能跟唱的英语歌，一词一句，先给我看歌词。
