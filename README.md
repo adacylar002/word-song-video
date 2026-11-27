@@ -1,6 +1,6 @@
 # 单词唱成歌 · Word Song Video
 
-想让学生一边唱 *jump、clap、spin*，一边跟着漫画做动作？把这节课的单词交给 AI 助手，用这个 Skill 编一首短歌、配上漫画和中英字幕，做成一支竖屏 MP4。已经有歌，也可以直接从录音开始。
+把英语单词编成歌，做成带中英字幕的竖屏视频。也可以上传已有歌曲，给它配上漫画和字幕。
 
 **[下载 22 秒原声样片（MP4）](https://github.com/adacylar002/word-song-video/releases/latest/download/five-words.mp4)** · **[下载技能包（ZIP）](https://github.com/adacylar002/word-song-video/releases/latest/download/word-song-video.zip)**
 
@@ -31,7 +31,7 @@ npx skills add adacylar002/word-song-video
 
 **我有一组词**
 
-> 把 jump、clap、spin 做成小学生能跟唱的漫画短歌。一词一句，唱到哪个动作，漫画里就演哪个动作。先给我看歌词。
+> 用「单词唱成歌」把 jump、clap、spin 编成一首英语歌，做成带中文字幕的漫画视频。
 
 换成你想教的词就行。确认歌词和曲风后，可以上传自己的录音，也可以选择在线作曲。
 
