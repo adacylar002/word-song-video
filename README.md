@@ -6,17 +6,14 @@
 
 这是安装用的完整技能包，点上面的蓝色文字即可下载。
 
-## 在 WorkBuddy 中开始
+## 开始创作
 
-1. **下载**：点上方「下载技能包（ZIP）」。
-2. **导入**：在电脑端 WorkBuddy 打开「专家·技能·连接器 → 技能」，点「添加技能 → 上传技能」，选择刚下载的 ZIP。
-3. **说出需求**：新建对话，把下面这句话发给它；单词换成你自己的就行。
+下载后，把文件直接拖入 WorkBuddy 对话，再告诉它想做什么。例如：
 
 > 用「单词变漫画 MV」把 Looksmaxxing、Moneymaxxing、Sleepmaxxing、Tokenmaxxing、Cozymaxxing 做成英语跟唱漫画视频。歌词要简单，曲风要轻快俏皮。先给我歌词和推荐曲风，等我确认后再制作。
 
 它会先和你确认歌词与曲风。音乐可以自己上传，也可以选择在线作曲。做好后，在工作区的作品目录找到 MP4。
 
-[WorkBuddy 官方导入说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
 
 ## 看看成品
 
